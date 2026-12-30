@@ -139,4 +139,13 @@ window.DARK = [
 ["Owain Dekarion","Raven Guard","He was your best friend, until they took him at ten years old. Now he's a seven-foot assassin, and there are feathers on your windowsill. You live forty floors up."]
 ];
 
-window.CATLINES = ["Purrs. The candles flicker.","She's been here since the chapel was built. Nobody let her in.","She likes the light from the red window best.","She has knocked over one candle. She's looking at the next one.","She approves of you. Don't let it go to your head."];
+window.CATLINES = ["Purrs. The candles flicker.","She's been here since the cathedral was built. Nobody gave her the throne, she took it.","She likes the light from the red window best.","She has knocked over one candle. She's looking at the next one.","She approves of you. Don't let it go to your head."];
+
+// THE PAINTINGS. Put a picture in img/ and its file name here. Empty means the drawn version shows instead.
+window.PICS = {hall:"",hallPhone:"",actaeon:"",cassius:"",emperor:"",fulgrim:"",perturabo:"",sanguinius:"",cat:"",skull:""};
+
+// WHAT THE FLOATING SKULL SAYS
+window.SKULL = ["The Emperor has seen your browser history.","I was a librarian once. This is worse.","You have a message from Malcador. It's just the word \"well.\"","Attention. Someone has left a cat on the throne. Again.","Your devotion has been recorded. So has everything else.","The Lord of Iron asks that you stop touching the windows. He built the windows.","Fulgrim would like more light. Fulgrim always would like more light.","A Custodian is behind you. He isn't hovering. He's stationed.","Warning: feathers in the ventilation.","The Lord-Captain says you're tolerable. I'd sit down, if I were you.","There is only war. And, apparently, this."];
+
+// THE DISAPPOINTMENT DIAL, from fine to very much not fine
+window.VERDICTS = ["He's pleased. Nobody knows what to do. Somebody fetch Malcador.","He's let out a small sigh. It was heard on the moon.","He's pinching the bridge of his nose.","He's asked who made this website. Nobody's told him.","He's gone very calm, which is worse.","He conquered the galaxy for this. He'd like you to know that.","Total disappointment. He's also bookmarked it."];
