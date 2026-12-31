@@ -182,3 +182,6 @@ footer .tobar{display:flex;width:fit-content;align-items:center;gap:16px;max-wid
 /* the painted floor, under the candles and the cat */
 .nave::before{content:"";position:absolute;bottom:0;left:calc((100% - var(--W))/2);width:var(--W);height:calc(var(--W)*.235);background:url(img/hero.jpg) 50% 100%/100% auto no-repeat;-webkit-mask:linear-gradient(#0000,#000 45%);mask:linear-gradient(#0000,#000 45%)}
 .nave .say{text-shadow:0 0 6px #1a0a14,0 0 12px #1a0a14,0 1px 2px #1a0a14}
+
+/* the painted bottle, straight off the bar */
+.tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
