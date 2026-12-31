@@ -187,3 +187,10 @@ footer .tobar{display:flex;width:fit-content;align-items:center;gap:16px;max-wid
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+
+
+/* === nights only: no white sections, easy on the eyes in a dark room === */
+:root{--dark:#fbeed8}
+.roll,.paper,.scroll span,.bubble,.intro blockquote,.pairs button,.ten li{background-color:#6a4526;background-blend-mode:multiply}
+.book{background-color:#6a4526;background-blend-mode:multiply,multiply}.ten li.hit{background:linear-gradient(#8a5a1caa,#8a5a1caa),url(img/tex-paper.webp) #6a4526;background-blend-mode:normal,multiply}
+.times h3,.tiebox b,.tiebox h3,.ten h3,dt,.pairs small{color:#ffc46b}
