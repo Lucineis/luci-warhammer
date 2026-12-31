@@ -50,7 +50,7 @@ function win(m,k){
 
 $(".windows").innerHTML=MEN.map((m,i)=>`<li><button class="win" data-id="${m.id}" style="--g:${m.glass[0]}"><span class="glow"></span>${win(m,i)}<span class="name"><b>${m.name}</b><i>${m.title}</i></span></button></li>`).join("");
 $$(".win").forEach(b=>b.onclick=()=>location.hash=b.dataset.id);
-$(".unlit").innerHTML=DARK.map((d,i)=>`<article>${win(null,"d"+i)}<div><h3>${d[0]}</h3><small>${d[1]}</small><p>${d[2]}</p></div></article>`).join("");
+
 
 function candles(){
  $(".candles").innerHTML=MEN.map((m,i)=>{const h=[62,48,70,54,74,50][i];return `<div class="cn ${seen.includes(m.id)?"on":""}"><svg viewBox="0 -14 40 140"><g class="fl"><ellipse cx="20" cy="${98-h}" rx="19" ry="21" fill="${m.glass[0]}" opacity=".4"/><path d="M20 ${74-h}c9 12 11 18 8 24-3 6-13 6-16 0-3-6 0-13 8-24z" fill="#ffc14d"/><path d="M20 ${86-h}c4 6 5 9 4 12-2 3-6 3-8 0-1-3 0-6 4-12z" fill="#fff6d8"/></g><path d="M20 ${102-h}v8" stroke="#2a1a22" stroke-width="2.500"/><path d="M7 ${110-h}q13-6 26 0V112H7z" fill="#ff7db8"/><path d="M7 ${110-h}q4-2 8-3v24q-3 5-5 0V${124-h}zM26 ${107-h}q4 1 7 3V112h-7z" fill="#ffb0d5" opacity=".75"/><path d="M1 108h38l-6 8H7zM15 116h10l5 8H10z" fill="#c08a37"/><path d="M1 108h38v3H1z" fill="#ffe0a0"/></svg></div>`}).join("");

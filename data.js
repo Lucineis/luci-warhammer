@@ -133,12 +133,6 @@ window.WORDS = [
 ["Remembrancer","An artist sent along to make the war look good."]
 ];
 
-// WINDOWS THAT AREN'T LIT YET
-window.DARK = [
-["Artoran Gyallarhorn","Black Legion","The Butcher of Nine Hives. They offered him forever, and he said no."],
-["Owain Dekarion","Raven Guard","He was your best friend, until they took him at ten years old. Now he's a seven-foot assassin, and there are feathers on your windowsill. You live forty floors up."]
-];
-
 window.CATLINES = ["Purrs. The candles flicker.","She's been here since the cathedral was built. Nobody gave her the throne, she took it.","She likes the light from the red window best.","She has knocked over one candle. She's looking at the next one.","She approves of you. Don't let it go to your head."];
 
 // THE PAINTINGS. Put a picture in img/ and its file name here. Empty means the drawn version shows instead.
